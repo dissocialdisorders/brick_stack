@@ -1,0 +1,11 @@
+.pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 24px 0;
+	padding: 16px 0;
+}
+
+.pagination .ant-pagination {
+	margin: 0;
+}

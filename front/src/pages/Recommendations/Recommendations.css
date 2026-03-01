@@ -1,0 +1,24 @@
+.recommendations {
+	padding: 20px;
+	max-width: 1500px;
+	margin: 0 auto;
+}
+
+.recommendations h1 {
+	margin-bottom: 24px;
+	font-size: 24px;
+	color: #1890ff;
+}
+
+.recommendations-list {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.recommendations__empty {
+	text-align: center;
+	padding: 40px;
+	color: #999;
+	font-size: 16px;
+}

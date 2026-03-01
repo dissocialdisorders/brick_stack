@@ -1,0 +1,58 @@
+.edit-listing {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	background-color: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.edit-listing__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 24px;
+}
+
+.edit-listing h1 {
+	margin: 0;
+	font-size: 24px;
+	color: #1890ff;
+}
+
+.edit-listing .ant-form-item-label > label {
+	font-weight: 500;
+}
+
+.edit-listing .ant-upload-select-picture-card {
+	width: 100%;
+	height: 100%;
+}
+
+.edit-listing .ant-upload-list-picture-card .ant-upload-list-item {
+	width: 150px;
+	height: 150px;
+}
+
+.edit-listing__loading {
+	text-align: center;
+	padding: 40px;
+	font-size: 18px;
+	color: #999;
+}
+
+@media (max-width: 768px) {
+	.edit-listing {
+		padding: 16px;
+	}
+
+	.edit-listing__header {
+		flex-direction: column;
+		gap: 16px;
+		align-items: flex-start;
+	}
+
+	.edit-listing h1 {
+		font-size: 20px;
+	}
+}

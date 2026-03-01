@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.next/
+server/dist/
+.env
+.env.*
+.dev-pids*
+*.log
+front/src/backup-*/

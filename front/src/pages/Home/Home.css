@@ -1,0 +1,79 @@
+.home {
+	padding: 20px;
+	max-width: 1400px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.home__header {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	margin-bottom: 24px;
+	padding-bottom: 16px;
+	border-bottom: 1px solid #f0f0f0;
+	width: 100%;
+	flex-shrink: 0;
+	order: -1;
+}
+
+.home__type-selector {
+	margin-bottom: 0;
+}
+
+.home__content {
+	display: grid;
+	grid-template-columns: 280px 1fr;
+	gap: 24px;
+	align-items: start;
+	width: 100%;
+	flex: 1;
+	min-height: 0;
+}
+
+.home__filters {
+	position: sticky;
+	top: 20px;
+	max-height: calc(100vh - 40px);
+	overflow-y: auto;
+}
+
+.home__listings-section {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.home__listings {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.home__empty {
+	text-align: center;
+	padding: 40px;
+	color: #999;
+	font-size: 16px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+	.home__content {
+		grid-template-columns: 1fr;
+	}
+
+	.home__filters {
+		position: static;
+		max-height: none;
+	}
+
+	.home__header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 16px;
+	}
+}

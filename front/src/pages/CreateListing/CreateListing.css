@@ -1,0 +1,38 @@
+.create-listing {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	background-color: #fff;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.create-listing h1 {
+	margin-bottom: 24px;
+	font-size: 24px;
+	color: #1890ff;
+}
+
+.create-listing .ant-form-item-label > label {
+	font-weight: 500;
+}
+
+.create-listing .ant-upload-select-picture-card {
+	width: 100%;
+	height: 100%;
+}
+
+.create-listing .ant-upload-list-picture-card .ant-upload-list-item {
+	width: 150px;
+	height: 150px;
+}
+
+@media (max-width: 768px) {
+	.create-listing {
+		padding: 16px;
+	}
+
+	.create-listing h1 {
+		font-size: 20px;
+	}
+}

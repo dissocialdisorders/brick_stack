@@ -1,0 +1,62 @@
+.filters {
+	background: #fff;
+	border-radius: 8px;
+	padding: 16px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filters__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 16px;
+}
+
+.filters__header h3 {
+	margin: 0;
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.filters__group {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.filters__group label {
+	font-weight: 500;
+	font-size: 14px;
+	color: #333;
+	margin-bottom: 4px;
+}
+
+.filters__range {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+/* Ant Design Collapse customization */
+.filters .ant-collapse {
+	border: none;
+	background: transparent;
+}
+
+.filters .ant-collapse-item {
+	border-bottom: 1px solid #f0f0f0;
+	margin-bottom: 8px;
+}
+
+.filters .ant-collapse-header {
+	padding: 12px 0 !important;
+	font-weight: 500;
+}
+
+.filters .ant-collapse-content {
+	border-top: none;
+}
+
+.filters .ant-collapse-content-box {
+	padding: 12px 0 !important;
+}
